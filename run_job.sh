@@ -5,7 +5,7 @@
 #SBATCH --cpus-per-task=4
 #SBATCH --gres=gpu:1
 #SBATCH --mem=40G
-#SBATCH --time=01:00:00
+#SBATCH --time=03:00:00
 #SBATCH --output=/scratch/network/ed7712/output_%j.log
 #SBATCH --error=/scratch/network/ed7712/error_%j.log
 
